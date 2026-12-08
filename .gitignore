@@ -1,0 +1,19 @@
+# Secrets and credentials — never commit these.
+.env
+.env.*
+
+# Local runtime data (conversation memory, handoff log)
+data/conversations.json
+data/conversations.json.tmp
+data/handoffs.jsonl
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Logs and OS files
+*.log
+.DS_Store
